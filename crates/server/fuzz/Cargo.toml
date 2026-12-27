@@ -30,7 +30,7 @@ mosaic-server = { path = ".." }
 # The client data the target builds around the ceremony challenge.
 base64ct = { version = "=1.8.3", default-features = false, features = ["alloc"] }
 # The same versions and features as the main workspace.
-serde = { version = "=1.0.229", default-features = false, features = ["std"] }
+serde = { version = "=1.0.230", default-features = false, features = ["std"] }
 
 [[bin]]
 name = "request_bodies"
