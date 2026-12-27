@@ -25,7 +25,7 @@ libfuzzer-sys = "=0.4.13"
 mosaic-core = { path = "../../core" }
 mosaic-native-messaging = { path = ".." }
 # The same version and features as the main workspace.
-serde_json = { version = "=1.0.154", default-features = false, features = ["std", "float_roundtrip", "raw_value"] }
+serde_json = { version = "=1.0.157", default-features = false, features = ["std", "float_roundtrip", "raw_value"] }
 
 [[bin]]
 name = "envelope"
